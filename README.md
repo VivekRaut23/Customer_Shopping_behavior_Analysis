@@ -1,2 +1,2 @@
-# Customer_Shopping_behavior_Analysis
+# Customer_Shopping_Behavior_Analysis
 Data Analytics project showcasing customer shopping behavior analysis using Python, SQl and PowerBI.
